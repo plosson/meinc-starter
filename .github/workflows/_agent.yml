@@ -1,0 +1,11 @@
+name: {{AGENT_NAME}}
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    uses: ./.github/workflows/base.yml
+    with:
+      agent: {{AGENT_ID}}
+    secrets: inherit
